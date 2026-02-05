@@ -226,6 +226,3 @@ Sends merged data to Analytics
 
 DLQ captures failed messages after retries.
 
-
-Kafka enables **language-agnostic integration** between Java and Python services.
-
