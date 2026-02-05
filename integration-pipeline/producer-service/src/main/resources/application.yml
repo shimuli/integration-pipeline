@@ -1,0 +1,24 @@
+server:
+  port: 8082
+
+crm:
+  url: http://localhost:8081
+
+  debug: true
+
+  logging:
+    level:
+      org.springframework.retry: DEBUG
+      org.springframework.aop: INFO
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+topics:
+  customer: customer_data
+  inventory: inventory_data
+
